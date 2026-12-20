@@ -143,5 +143,4 @@ classDiagram
     BookFactory ..> Book : creates
 ```
 
-## Notes
-This educational implementation uses in-memory repositories. Data is lost when the application exits. A production version should add database persistence, authentication, due dates, overdue handling and concurrency control.
+
